@@ -72,7 +72,7 @@ select
     , cast(null as {{ dbt.type_numeric() }}) as paid_amount
     , cast(null as {{ dbt.type_numeric() }}) as allowed_amount
     , cast(null as {{ dbt.type_numeric() }}) as charge_amount
-    , cast(null as {{ dbt.type_string() }}) as data_source
+    , cast(data_source as {{ dbt.type_string() }}) as data_source
     , cast(null as {{ dbt.type_string() }}) as file_name
     , cast(null as {{ dbt.type_timestamp() }}) as ingest_datetime
 from base
